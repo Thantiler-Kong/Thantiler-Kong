@@ -20,7 +20,7 @@
 
 ## About
 
-**Thantiler** — also **Sun Kongzhu**, real name Sun Zhou. A Gen-Z founder and competition builder, now a **product manager** in electronics.
+**Thantiler** — also **Sun Kongzhu**.A Gen-Z founder and competition builder, now a **product manager** in electronics.
 
 My work sits in two places: **automation** and **RF**. I take a messy requirement, turn it into a spec someone can build, and then keep that product alive from prototype to something a customer would actually pay for.
 
@@ -28,7 +28,6 @@ My work sits in two places: **automation** and **RF**. I take a messy requiremen
 
 - **Role** — Product Manager, electronics
 - **Focus** — Automation & RF
-- **Study** — Hangzhou Dianzi University, B.E. in Electronic Information Engineering (2025.09 –)
 - **Base** — China ⇄ Singapore, studying and working on both sides
 - **Personality** — ENTJ / INFP
 - **Character** — Gen-Z founder · competitor
@@ -43,12 +42,10 @@ My work sits in two places: **automation** and **RF**. I take a messy requiremen
 | 🥈 Silver | Provincial | China International College Students' Innovation Competition · Zhejiang | 2026 |
 | 🥈 Silver | Provincial | "Challenge Cup" College Students' Entrepreneurship Plan Competition · Zhejiang | 2026 |
 
-*Project lead on every entry above — the awards are the team's, the coordination was mine.*
-
 ## Now
 
 - 🦄 **Yunmao (Cloud Anchor) Information Technology Co., Ltd.** — Co-Founder
-- 🦄 **Xuanpo Robotics Co., Ltd.** — Product Manager, electronics (automation & RF)
+- 🦄 **Xuanpo Robotics Co., Ltd.** — Product Manager, electronics
 - 🎧 **Practical Dreamland Club** — Founder & Lead; audio mixing and stage work
 - 🏆 **China Internet+ Competition · Challenge Cup** — ongoing
 
